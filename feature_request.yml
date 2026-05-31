@@ -1,0 +1,45 @@
+name: Feature request
+description: Have an idea? We'd love to hear it.
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The best feature requests explain *why* you want something, not just *what* you want. A sentence about the problem you're trying to solve helps us understand if the feature is the right solution.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation where you wished this feature existed.
+      placeholder: "During hackathons I often forget to assign ownership for each task, and then two people do the same thing..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to happen?
+      description: Your idea for how to solve it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Have you tried any workarounds?
+      description: What have you done instead? This helps us understand the scope.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Where does this feature live?
+      options:
+        - label: Chat / agent behavior
+        - label: UI / design
+        - label: New tab or panel
+        - label: Performance
+        - label: Something else

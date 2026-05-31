@@ -1,0 +1,38 @@
+{
+  "name": "pirates-of-coral-bean",
+  "version": "0.1.0",
+  "description": "Captain Coral — an AI personal agent for hackathon crews, built for Pirates of Coral-Bean",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx",
+    "format": "prettier --write src/**/*.{js,jsx,css}"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.5.0",
+    "eslint-plugin-react": "^7.34.3",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "prettier": "^3.3.2",
+    "vite": "^5.3.1"
+  },
+  "keywords": [
+    "hackathon",
+    "ai-agent",
+    "claude",
+    "anthropic",
+    "pirates-of-coral-bean"
+  ],
+  "author": "The Coral Crew",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
